@@ -1939,6 +1939,10 @@
       finalProject.innerHTML = `
         <h3><a href="https://docs.google.com/document/d/1P2HOxvi1i8d4CYFpuukds-h4sF16XVMeeLb5a68FsQw/edit?tab=t.0">Final Project Instructions</a></h3>
         <p>Work in teams of four to create a compelling computer vision or computational photography project. The project includes a proposal, two GSI check-ins, a final presentation, and a final deliverable. See the instructions for requirements, deadlines, grading, and ideas for inspiration.</p>
+        <ul>
+          <li><a href="final-project/voting/">Vote for the class choice</a> (short link: <code>cal-cs180.github.io/fa26/final-project/voting</code>)</li>
+          <li><a href="final-project/questions/">Ask a question</a> (short link: <code>cal-cs180.github.io/fa26/final-project/questions</code>)</li>
+        </ul>
       `;
       projects.appendChild(finalProject);
       const submissionNote = [...projects.querySelectorAll('p')].find((paragraph) => paragraph.textContent.includes('submission specification'));
