@@ -384,10 +384,10 @@
               </td>
             </tr>
           </tbody>
-          <tbody>
+          <tbody data-always-show>
             <tr>
               <td class="table-cell text-center">Extra</td>
-              <td class="table-cell">3D Coordinates and Epipolar Geometry (not covered in section; optional practice)</td>
+              <td class="table-cell">3D Coordinates and Epipolar Geometry</td>
               <td class="table-cell">
                 <a href="./discussions/cs180_disc8_normal.pdf">Sheet</a> |
                 <a href="./discussions/cs180_disc8_solutions.pdf">Solutions</a> |
@@ -1968,7 +1968,7 @@
 
       const discussions = [...document.querySelectorAll('section')].find((section) => section.querySelector('h2')?.textContent.trim() === 'Discussions');
       const topicsTable = discussions.querySelectorAll('table')[1];
-      [...topicsTable.querySelectorAll('tbody')].slice(10).forEach((body) => body.remove());
+      [...topicsTable.querySelectorAll('tbody')].slice(10).filter((body) => !body.hasAttribute('data-always-show')).forEach((body) => body.remove());
 
       const courseDescription = [...document.querySelectorAll('section')].find((section) => section.querySelector('h2')?.textContent.trim() === 'Course Description');
       const exams = [...document.querySelectorAll('section')].find((section) => section.querySelector('h2')?.textContent.trim() === 'Exams');
