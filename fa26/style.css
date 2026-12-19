@@ -236,18 +236,19 @@ table {
   border-bottom: 1px solid var(--border-gray);
 }
 
-/* Class Choice Awards */
+/* Project Awards */
 .class-choice {
   font-weight: 600;
-  margin: var(--space-sm) 0 var(--space-md) 0;
+  margin: var(--space-sm) 0;
   display: flex;
   align-items: center;
   gap: var(--space-sm);
 }
 
-.class-choice img {
+.project-item .class-choice img {
   width: 20px;
   height: 20px;
+  margin: 0;
   flex-shrink: 0;
 }
 
